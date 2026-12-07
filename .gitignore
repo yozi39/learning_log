@@ -1,0 +1,19 @@
+# 先忽略所有东西，再一个个放行
+/*
+!/.gitignore
+!/README.md
+!/LiberOJ/
+!/c++/
+!/codeforce/
+!/luogu/
+!/niuke/
+!/study/
+!/模板题整理/
+
+#笔记
+/codeforce/*.txt
+.cph/
+/python/
+
+# 编译出来的程序不传
+*.exe

@@ -30,4 +30,3 @@ int main(){
         cout<<stu[i].No<<' '<<stu[i].total<<'\n';
     }
 }
-    

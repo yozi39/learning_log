@@ -1,5 +1,6 @@
 #include<stdio.h>
 #include<string.h>
+//mc火把问题
 int main(){
     int n,m,k;
     scanf("%d %d %d",&n,&m,&k);

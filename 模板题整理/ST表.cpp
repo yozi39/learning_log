@@ -53,3 +53,12 @@ int main(){
         putchar('\n');
     }
 }
+/*
+log表
+void init(){
+    lg[0]=-1;
+    for(int i=1;i<=N-1;i++){
+        lg[i]=lg[i>>1]+1;
+    }
+}
+*/
