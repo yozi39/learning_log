@@ -14,6 +14,7 @@
 /codeforce/*.txt
 .cph/
 /python/
+/codeforce/Edge_Cloud_Collaborative_Scheduling
 
 # 编译出来的程序不传
 *.exe
