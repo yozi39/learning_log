@@ -7,7 +7,7 @@ typedef pair<int,int> PII;
 
 #define qp '\n'
 
-const LL N = 2e5 + 5;
+const LL N = 1e6 + 5;
 const LL LINF = 0x3f3f3f3f3f3f3f3f;
 const int INF = 0x3f3f3f3f;
 
